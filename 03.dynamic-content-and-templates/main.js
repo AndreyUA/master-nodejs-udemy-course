@@ -8,6 +8,9 @@ const shopRoutes = require("./routes/shop");
 
 const app = express();
 
+app.set("view engine", "pug");
+app.set("views", "views"); // default value but was mentioned explicity in edu purposes
+
 app.use(bodyParser.urlencoded());
 app.use(express.static(path.join(__dirname, "public")));
 
